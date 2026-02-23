@@ -1,0 +1,165 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "FocusFlow — High Contrast Warm",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#1a1410",
+    "editor.foreground": "#f0e6d6",
+    "editor.lineHighlightBackground": "#2a2018",
+    "editor.selectionBackground": "#5a4a3088",
+    "editor.inactiveSelectionBackground": "#5a4a3044",
+    "editorCursor.foreground": "#ffcc66",
+    "editorLineNumber.foreground": "#6b5d4f",
+    "editorLineNumber.activeForeground": "#d4c4a8",
+    "editorWhitespace.foreground": "#2a201822",
+    "editorIndentGuide.background1": "#2a201866",
+    "editorBracketMatch.background": "#ffcc6633",
+    "editorBracketMatch.border": "#ffcc6688",
+    "editorError.foreground": "#ff6b6b",
+    "editorWarning.foreground": "#ffd166",
+
+    "activityBar.background": "#141008",
+    "activityBar.foreground": "#d4c4a8",
+    "sideBar.background": "#18120c",
+    "sideBar.foreground": "#d4c4a8",
+    "sideBarTitle.foreground": "#f0e6d6",
+
+    "statusBar.background": "#141008",
+    "statusBar.foreground": "#d4c4a8",
+
+    "titleBar.activeBackground": "#141008",
+    "titleBar.activeForeground": "#f0e6d6",
+
+    "tab.activeBackground": "#1a1410",
+    "tab.activeForeground": "#f0e6d6",
+    "tab.inactiveBackground": "#141008",
+    "tab.inactiveForeground": "#8a7b6a",
+    "tab.activeBorderTop": "#ffcc66",
+
+    "terminal.background": "#1a1410",
+    "terminal.foreground": "#f0e6d6",
+
+    "focusBorder": "#ffcc6666",
+    "input.background": "#2a2018",
+    "input.foreground": "#f0e6d6",
+    "input.border": "#5a4a30",
+
+    "list.activeSelectionBackground": "#5a4a30",
+    "list.activeSelectionForeground": "#f0e6d6",
+    "list.hoverBackground": "#2a2018",
+
+    "contrastBorder": "#5a4a3088"
+  },
+  "tokenColors": [
+    {
+      "name": "Comments",
+      "scope": ["comment", "punctuation.definition.comment"],
+      "settings": {
+        "foreground": "#7a6b58",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Keywords — high visibility amber",
+      "scope": ["keyword", "storage.type", "storage.modifier"],
+      "settings": {
+        "foreground": "#ffcc66",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Control flow",
+      "scope": ["keyword.control"],
+      "settings": {
+        "foreground": "#ffa94d",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Strings — cool green for strong contrast against warm bg",
+      "scope": ["string", "string.quoted"],
+      "settings": {
+        "foreground": "#95d5b2"
+      }
+    },
+    {
+      "name": "Numbers and constants",
+      "scope": ["constant.numeric", "constant.language"],
+      "settings": {
+        "foreground": "#ff8b94"
+      }
+    },
+    {
+      "name": "Functions",
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "meta.function-call"
+      ],
+      "settings": {
+        "foreground": "#74c7ec"
+      }
+    },
+    {
+      "name": "Types and classes",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#ffd8a8",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Variables",
+      "scope": ["variable", "variable.other"],
+      "settings": {
+        "foreground": "#f0e6d6"
+      }
+    },
+    {
+      "name": "Parameters",
+      "scope": ["variable.parameter"],
+      "settings": {
+        "foreground": "#e8cba4"
+      }
+    },
+    {
+      "name": "Operators and punctuation — clear but not competing",
+      "scope": [
+        "keyword.operator",
+        "punctuation",
+        "punctuation.separator",
+        "punctuation.terminator"
+      ],
+      "settings": {
+        "foreground": "#b8a88a"
+      }
+    },
+    {
+      "name": "Tags",
+      "scope": ["entity.name.tag"],
+      "settings": {
+        "foreground": "#74c7ec"
+      }
+    },
+    {
+      "name": "Attributes",
+      "scope": ["entity.other.attribute-name"],
+      "settings": {
+        "foreground": "#ffd8a8",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Decorators",
+      "scope": ["meta.decorator", "punctuation.decorator"],
+      "settings": {
+        "foreground": "#ffa94d"
+      }
+    }
+  ]
+}

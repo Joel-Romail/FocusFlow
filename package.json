@@ -1,0 +1,229 @@
+{
+  "name": "focusflow",
+  "displayName": "FocusFlow — Neurodiversity-Friendly Focus Mode",
+  "description": "Reduce cognitive overload while coding. Focus mode, reading ruler, dyslexia/ADHD-tuned themes, and gentle break reminders.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Joial Danyal",
+    "url": "https://github.com/Joel-Romail"
+  },
+  "publisher": "joialdanyal",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Joel-Romail/focusflow-vscode"
+  },
+  "homepage": "https://github.com/Joel-Romail/focusflow-vscode#readme",
+  "bugs": {
+    "url": "https://github.com/Joel-Romail/focusflow-vscode/issues"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "keywords": [
+    "accessibility",
+    "neurodiversity",
+    "adhd",
+    "dyslexia",
+    "focus",
+    "readability"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "focusflow.toggleFocusMode",
+        "title": "FocusFlow: Toggle Focus Mode",
+        "icon": "$(eye)"
+      },
+      {
+        "command": "focusflow.toggleReadingRuler",
+        "title": "FocusFlow: Toggle Reading Ruler"
+      },
+      {
+        "command": "focusflow.startBreakTimer",
+        "title": "FocusFlow: Start Break Reminder Timer"
+      },
+      {
+        "command": "focusflow.stopBreakTimer",
+        "title": "FocusFlow: Stop Break Reminder Timer"
+      },
+      {
+        "command": "focusflow.resetAllSettings",
+        "title": "FocusFlow: Reset All Settings to Defaults"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "focusflow.toggleFocusMode",
+        "key": "ctrl+shift+f12",
+        "mac": "cmd+shift+f12"
+      },
+      {
+        "command": "focusflow.toggleReadingRuler",
+        "key": "ctrl+shift+f11",
+        "mac": "cmd+shift+f11"
+      }
+    ],
+    "configuration": {
+      "title": "FocusFlow",
+      "properties": {
+        "focusflow.focusMode.hideExplorer": {
+          "type": "boolean",
+          "default": true,
+          "description": "Hide the file explorer sidebar when Focus Mode is active.",
+          "order": 1
+        },
+        "focusflow.focusMode.hideTerminal": {
+          "type": "boolean",
+          "default": true,
+          "description": "Hide the terminal panel when Focus Mode is active.",
+          "order": 2
+        },
+        "focusflow.focusMode.hideStatusBar": {
+          "type": "boolean",
+          "default": true,
+          "description": "Hide the status bar when Focus Mode is active.",
+          "order": 3
+        },
+        "focusflow.focusMode.hideActivityBar": {
+          "type": "boolean",
+          "default": true,
+          "description": "Hide the activity bar (left icon strip) when Focus Mode is active.",
+          "order": 4
+        },
+        "focusflow.focusMode.hideMinimap": {
+          "type": "boolean",
+          "default": true,
+          "description": "Hide the minimap when Focus Mode is active.",
+          "order": 5
+        },
+        "focusflow.focusMode.hideBreadcrumbs": {
+          "type": "boolean",
+          "default": false,
+          "description": "Hide breadcrumb navigation when Focus Mode is active.",
+          "order": 6
+        },
+        "focusflow.readingRuler.enabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable the reading ruler (highlights current line, dims surrounding code).",
+          "order": 10
+        },
+        "focusflow.readingRuler.dimOpacity": {
+          "type": "number",
+          "default": 0.4,
+          "minimum": 0.1,
+          "maximum": 0.9,
+          "description": "Opacity for dimmed (non-current) lines. Lower = more dimmed. Range: 0.1–0.9.",
+          "order": 11
+        },
+        "focusflow.readingRuler.highlightColor": {
+          "type": "string",
+          "default": "rgba(255, 220, 100, 0.12)",
+          "description": "Background color for the highlighted current line (CSS rgba).",
+          "order": 12
+        },
+        "focusflow.readingRuler.contextLines": {
+          "type": "integer",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10,
+          "description": "Number of lines above/below the cursor to keep at full brightness. 0 = only the current line.",
+          "order": 13
+        },
+        "focusflow.breakReminder.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable gentle break reminders after continuous coding.",
+          "order": 20
+        },
+        "focusflow.breakReminder.intervalMinutes": {
+          "type": "integer",
+          "default": 25,
+          "minimum": 5,
+          "maximum": 120,
+          "description": "Minutes of continuous coding before a break reminder appears.",
+          "order": 21
+        },
+        "focusflow.breakReminder.breakDurationMinutes": {
+          "type": "integer",
+          "default": 5,
+          "minimum": 1,
+          "maximum": 30,
+          "description": "Suggested break duration (shown in the reminder message).",
+          "order": 22
+        },
+        "focusflow.breakReminder.message": {
+          "type": "string",
+          "default": "",
+          "description": "Custom break reminder message. Leave empty for the default gentle prompt.",
+          "order": 23
+        },
+        "focusflow.breakReminder.sound": {
+          "type": "boolean",
+          "default": false,
+          "description": "Play a subtle notification sound with the break reminder.",
+          "order": 24
+        },
+        "focusflow.font.useOpenDyslexic": {
+          "type": "boolean",
+          "default": false,
+          "markdownDescription": "Set the editor font to [OpenDyslexic](https://opendyslexic.org/) for improved readability. The font must be installed on your system.",
+          "order": 30
+        },
+        "focusflow.font.increasedLineHeight": {
+          "type": "boolean",
+          "default": false,
+          "description": "Increase line height to 1.8 for improved readability.",
+          "order": 31
+        },
+        "focusflow.font.increasedLetterSpacing": {
+          "type": "boolean",
+          "default": false,
+          "description": "Increase letter spacing for improved character distinction.",
+          "order": 32
+        }
+      }
+    },
+    "themes": [
+      {
+        "label": "FocusFlow — Calm (Low Stimulation)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/focusflow-calm.json"
+      },
+      {
+        "label": "FocusFlow — High Contrast Warm",
+        "uiTheme": "vs-dark",
+        "path": "./themes/focusflow-high-contrast-warm.json"
+      },
+      {
+        "label": "FocusFlow — Soft Light",
+        "uiTheme": "vs",
+        "path": "./themes/focusflow-soft-light.json"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "@vscode/vsce": "^3.7.1",
+    "eslint": "^8.56.0",
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "FocusFlow — Calm (Low Stimulation)",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#1e1e2e",
+    "editor.foreground": "#cdd6f4",
+    "editor.lineHighlightBackground": "#28283d",
+    "editor.selectionBackground": "#3b3b5c88",
+    "editor.inactiveSelectionBackground": "#3b3b5c44",
+    "editorCursor.foreground": "#b4befe",
+    "editorLineNumber.foreground": "#585b70",
+    "editorLineNumber.activeForeground": "#a6adc8",
+    "editorWhitespace.foreground": "#31324422",
+    "editorIndentGuide.background1": "#31324466",
+    "editorBracketMatch.background": "#b4befe22",
+    "editorBracketMatch.border": "#b4befe66",
+
+    "activityBar.background": "#181825",
+    "activityBar.foreground": "#a6adc8",
+    "sideBar.background": "#1a1a2e",
+    "sideBar.foreground": "#a6adc8",
+    "sideBarTitle.foreground": "#cdd6f4",
+
+    "statusBar.background": "#181825",
+    "statusBar.foreground": "#a6adc8",
+    "statusBar.debuggingBackground": "#45475a",
+
+    "titleBar.activeBackground": "#181825",
+    "titleBar.activeForeground": "#cdd6f4",
+
+    "tab.activeBackground": "#1e1e2e",
+    "tab.activeForeground": "#cdd6f4",
+    "tab.inactiveBackground": "#181825",
+    "tab.inactiveForeground": "#6c7086",
+    "tab.activeBorderTop": "#b4befe",
+
+    "terminal.background": "#1e1e2e",
+    "terminal.foreground": "#cdd6f4",
+
+    "focusBorder": "#b4befe44",
+    "widget.shadow": "#00000033",
+    "input.background": "#28283d",
+    "input.foreground": "#cdd6f4",
+    "input.border": "#3b3b5c",
+    "dropdown.background": "#28283d",
+
+    "list.activeSelectionBackground": "#3b3b5c",
+    "list.activeSelectionForeground": "#cdd6f4",
+    "list.hoverBackground": "#28283d"
+  },
+  "tokenColors": [
+    {
+      "name": "Comments — deliberately low contrast to stay out of the way",
+      "scope": ["comment", "punctuation.definition.comment"],
+      "settings": {
+        "foreground": "#585b70",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Keywords",
+      "scope": ["keyword", "storage.type", "storage.modifier"],
+      "settings": {
+        "foreground": "#b4befe"
+      }
+    },
+    {
+      "name": "Control flow — slightly distinct from keywords for scanability",
+      "scope": ["keyword.control"],
+      "settings": {
+        "foreground": "#cba6f7"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": ["string", "string.quoted"],
+      "settings": {
+        "foreground": "#a6e3a1"
+      }
+    },
+    {
+      "name": "Numbers and constants",
+      "scope": ["constant.numeric", "constant.language"],
+      "settings": {
+        "foreground": "#fab387"
+      }
+    },
+    {
+      "name": "Functions — warm and easy to spot",
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "meta.function-call"
+      ],
+      "settings": {
+        "foreground": "#89b4fa"
+      }
+    },
+    {
+      "name": "Types and classes",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#f9e2af"
+      }
+    },
+    {
+      "name": "Variables — base foreground, minimal distraction",
+      "scope": ["variable", "variable.other"],
+      "settings": {
+        "foreground": "#cdd6f4"
+      }
+    },
+    {
+      "name": "Parameters",
+      "scope": ["variable.parameter"],
+      "settings": {
+        "foreground": "#f2cdcd"
+      }
+    },
+    {
+      "name": "Operators and punctuation",
+      "scope": [
+        "keyword.operator",
+        "punctuation",
+        "punctuation.separator",
+        "punctuation.terminator"
+      ],
+      "settings": {
+        "foreground": "#9399b2"
+      }
+    },
+    {
+      "name": "Tags (HTML/JSX)",
+      "scope": ["entity.name.tag"],
+      "settings": {
+        "foreground": "#89b4fa"
+      }
+    },
+    {
+      "name": "Attributes",
+      "scope": ["entity.other.attribute-name"],
+      "settings": {
+        "foreground": "#f9e2af",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Decorators/annotations",
+      "scope": ["meta.decorator", "punctuation.decorator"],
+      "settings": {
+        "foreground": "#cba6f7"
+      }
+    }
+  ]
+}

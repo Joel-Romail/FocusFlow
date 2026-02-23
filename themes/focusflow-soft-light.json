@@ -1,0 +1,160 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "FocusFlow — Soft Light",
+  "type": "light",
+  "colors": {
+    "editor.background": "#faf6ef",
+    "editor.foreground": "#3c3836",
+    "editor.lineHighlightBackground": "#f0ebe0",
+    "editor.selectionBackground": "#d4c8a888",
+    "editor.inactiveSelectionBackground": "#d4c8a844",
+    "editorCursor.foreground": "#7c6f64",
+    "editorLineNumber.foreground": "#bdb6a8",
+    "editorLineNumber.activeForeground": "#7c6f64",
+    "editorWhitespace.foreground": "#e8e0d222",
+    "editorIndentGuide.background1": "#e8e0d266",
+    "editorBracketMatch.background": "#8f3f7122",
+    "editorBracketMatch.border": "#8f3f7166",
+    "editorError.foreground": "#c14a4a",
+    "editorWarning.foreground": "#b57614",
+
+    "activityBar.background": "#efe9de",
+    "activityBar.foreground": "#5c5650",
+    "sideBar.background": "#f4f0e6",
+    "sideBar.foreground": "#5c5650",
+    "sideBarTitle.foreground": "#3c3836",
+
+    "statusBar.background": "#efe9de",
+    "statusBar.foreground": "#5c5650",
+
+    "titleBar.activeBackground": "#f4f0e6",
+    "titleBar.activeForeground": "#3c3836",
+
+    "tab.activeBackground": "#faf6ef",
+    "tab.activeForeground": "#3c3836",
+    "tab.inactiveBackground": "#f4f0e6",
+    "tab.inactiveForeground": "#928b80",
+    "tab.activeBorderTop": "#8f3f71",
+
+    "terminal.background": "#faf6ef",
+    "terminal.foreground": "#3c3836",
+
+    "focusBorder": "#8f3f7144",
+    "input.background": "#f4f0e6",
+    "input.foreground": "#3c3836",
+    "input.border": "#d4c8a8",
+
+    "list.activeSelectionBackground": "#d4c8a8",
+    "list.activeSelectionForeground": "#3c3836",
+    "list.hoverBackground": "#f0ebe0"
+  },
+  "tokenColors": [
+    {
+      "name": "Comments",
+      "scope": ["comment", "punctuation.definition.comment"],
+      "settings": {
+        "foreground": "#a89b8c",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Keywords",
+      "scope": ["keyword", "storage.type", "storage.modifier"],
+      "settings": {
+        "foreground": "#8f3f71"
+      }
+    },
+    {
+      "name": "Control flow",
+      "scope": ["keyword.control"],
+      "settings": {
+        "foreground": "#9d0006"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": ["string", "string.quoted"],
+      "settings": {
+        "foreground": "#427658"
+      }
+    },
+    {
+      "name": "Numbers and constants",
+      "scope": ["constant.numeric", "constant.language"],
+      "settings": {
+        "foreground": "#af3a03"
+      }
+    },
+    {
+      "name": "Functions",
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "meta.function-call"
+      ],
+      "settings": {
+        "foreground": "#076678"
+      }
+    },
+    {
+      "name": "Types and classes",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#b57614"
+      }
+    },
+    {
+      "name": "Variables",
+      "scope": ["variable", "variable.other"],
+      "settings": {
+        "foreground": "#3c3836"
+      }
+    },
+    {
+      "name": "Parameters",
+      "scope": ["variable.parameter"],
+      "settings": {
+        "foreground": "#5c5040"
+      }
+    },
+    {
+      "name": "Operators and punctuation",
+      "scope": [
+        "keyword.operator",
+        "punctuation",
+        "punctuation.separator",
+        "punctuation.terminator"
+      ],
+      "settings": {
+        "foreground": "#7c6f64"
+      }
+    },
+    {
+      "name": "Tags",
+      "scope": ["entity.name.tag"],
+      "settings": {
+        "foreground": "#076678"
+      }
+    },
+    {
+      "name": "Attributes",
+      "scope": ["entity.other.attribute-name"],
+      "settings": {
+        "foreground": "#b57614",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Decorators",
+      "scope": ["meta.decorator", "punctuation.decorator"],
+      "settings": {
+        "foreground": "#9d0006"
+      }
+    }
+  ]
+}
